@@ -88,7 +88,7 @@ footer {
 }
 
 img {
-  width: 100%;
+  width: 200px;
   height: auto;
 }
 /* Color code custom blue: #006D94 */
@@ -110,7 +110,12 @@ img {
     width: 10%;
     height: 350px;
   }
+  img {
+  width: 100px;
+  height: auto;
 }
+}
+  
   
 @media screen and (max-width: 767px) {
   nav ul {
@@ -151,5 +156,9 @@ img {
 }
 footer {
   padding: 10px;
+}
+img {
+  width: 100px;
+  height: auto;
 }
 }
