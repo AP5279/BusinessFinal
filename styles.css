@@ -34,7 +34,7 @@ nav a {
 }
 
 nav a:hover {
-  color: #1D2629;
+  color: 1D2629;
 }
 
 title {
@@ -70,7 +70,22 @@ footer {
   padding: 15px;
   margin-top: 20 px
 }
-  
+
+.hero {
+  text-align: center;
+  background-color: 1D2629;
+  color: white;
+  padding: 30px 10px;
+}
+
+.hero h1 {
+  color: white;
+  font-size: 3em;
+}
+
+.hero p {
+  font-size: 1.2em;
+}
 
 
 
