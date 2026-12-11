@@ -88,7 +88,7 @@ footer {
 }
 
 img {
-  width: 200px;
-  height: 300px;
+  width: 100%;
+  height: auto;
 }
 /* Color code custom blue: #006D94 */
