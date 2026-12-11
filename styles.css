@@ -92,3 +92,64 @@ img {
   height: auto;
 }
 /* Color code custom blue: #006D94 */
+
+@media screen and (max-width: 1023px)
+  nav ul {
+  gap:20px;
+}
+  main {
+    width:95%
+  }
+.hero h1 {
+  font-size: 2.5em;
+}
+  section {
+    padding: 25px;
+  }
+  iframe {
+    width: 10%;
+    height: 350px;
+  }
+}
+  
+@media screen and (max-width: 767px) {
+  nav ul {
+    flex-direction: column:
+    align-items: center;
+    gap: 10px;
+}
+nav {
+  padding: 10px 0
+}
+main {
+  width: 95%;
+  margin: 15px auto;
+}
+section {
+  padding: 15px;
+  margin-bottom: 15px
+}
+.hero h1 {
+  font-size: 2em;
+}
+
+.hero p {
+  font-size: 1em;
+}
+h1 {
+  font-size: 2em;
+}
+h2 {
+  font-size: 1.5em;
+}
+h3 {
+  font-size: 1.2em;
+}
+img {
+  width: 100%;
+  height: 210px;
+}
+footer {
+  padding: 10px;
+}
+}
