@@ -34,7 +34,7 @@ nav a {
 }
 
 nav a:hover {
-  color: 1D2629;
+  color: #1D2629;
 }
 
 title {
@@ -64,7 +64,7 @@ p {
 }
 
 footer {
-  bacground-color: 006D94;
+  bacground-color: #006D94;
   color: white;
   text-align: center;
   padding: 15px;
@@ -73,7 +73,7 @@ footer {
 
 .hero {
   text-align: center;
-  background-color: 1D2629;
+  background-color: #1D2629;
   color: white;
   padding: 30px 10px;
 }
